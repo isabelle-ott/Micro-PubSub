@@ -1,0 +1,62 @@
+# CMake and generated build trees
+/build*/
+/cmake-build-*/
+**/CMakeFiles/
+**/CMakeCache.txt
+**/cmake_install.cmake
+**/CTestTestfile.cmake
+**/Testing/
+compile_commands.json
+
+# Compiled firmware and host artifacts
+*.a
+*.bin
+*.d
+*.elf
+*.gcda
+*.gcno
+*.gcov
+*.hex
+*.map
+*.o
+*.obj
+*.su
+
+# Logs, caches, and temporary files
+*.log
+*.tmp
+*.swp
+*~
+.cache/
+.DS_Store
+Thumbs.db
+
+# Local IDE, AI-assistant, and note-taking state
+.agents/
+.claude/
+.codex/
+.cursor/
+.idea/
+.obsidian/
+.vscode/
+*.code-workspace
+AGENTS.md
+CLAUDE.md
+log_nextstep.txt
+project.txt
+
+# Local credentials and private configuration
+.env
+.env.*
+!.env.example
+auth.txt
+credentials.*
+secrets.*
+*.key
+*.p12
+*.pem
+*.pfx
+
+# Local hardware/debug captures
+seriallog/
+openocd.log
